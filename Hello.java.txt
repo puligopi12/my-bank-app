@@ -3,3 +3,10 @@ public static void main(String[] args){
 System.out.println("Hello world");
 }
 }
+class sample {
+
+void f1() {
+
+//code
+}
+}
